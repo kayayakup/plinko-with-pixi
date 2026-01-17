@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/style.css">
+    <title>Plinko</title>
+</head>
+
+<body>
+    <div id="app">
+        <div id="pixi-container">
+            <div id="ui">
+                <div id="ui-bar"></div>
+
+                <div id="credit-panel">
+                <div class="credit-title">TOTAL CREDIT</div>
+                <div class="credit-value" id="creditValue">100</div>
+                </div>
+
+                <button id="play">DROP</button>
+
+                <div id="bet-drop-stack">
+                    <div class="small-panel" id="bet-panel">
+                        <div class="drop-title">BET PER BALL</div>
+                        <div class="drop-controls">
+                            <button class="control-button minus">-</button>
+                            <div class="drop-value" id="betValue">1</div>
+                            <button class="control-button plus">+</button>
+                        </div>
+                    </div>
+
+                    <div class="small-panel" id="drop-panel">
+                        <div class="drop-title">DROP AMOUNT</div>
+                        <div class="drop-controls">
+                            <button class="control-button minus">-</button>
+                            <div class="drop-value" id="dropValue">1</div>
+                            <button class="control-button plus">+</button>
+                        </div>
+                    </div>
+                </div>
+
+
+        </div>
+        </div>
+        <!-- UI Layout -->
+        <div id="low-credit-overlay" class="hidden">
+        <div class="low-credit-popup">
+            <div class="popup-title">CREDIT IS LOW</div>
+            <div class="popup-text">Please refresh the page to continue.</div>
+            <button id="refresh-btn">Refresh</button>
+        </div>
+        
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
